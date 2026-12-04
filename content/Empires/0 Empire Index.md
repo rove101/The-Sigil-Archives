@@ -4,7 +4,6 @@ title: Empire Index
 ---
 
 # Empire Index
-
 ```base
 filters:
   and:

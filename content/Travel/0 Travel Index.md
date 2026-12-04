@@ -4,7 +4,6 @@ title: Travel Index
 ---
 
 # Travel Index
-
 ```base
 filters:
   and:

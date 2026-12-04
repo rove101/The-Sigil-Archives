@@ -4,7 +4,6 @@ title: Rules Index
 ---
 
 # Rules Index
-
 ```base
 filters:
   and:

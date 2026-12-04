@@ -2,17 +2,14 @@
 publish: true
 ---
 
-> [!quote] Villager from Unterland
-> “I ain't never seen it, but I know it's real. There were rumors the Great Beast was sighted near Niederhalde. Now the village is abandoned and overrun by monsters.”
-
+>[!quote] Villager from Unterland
+>“I ain't never seen it, but I know it's real. There were rumors the Great Beast was sighted near Niederhalde. Now the village is abandoned and overrun by monsters.”
 # Mutation Checks
-
 When a Mutation check is required, the character must make a Constitution saving throw, with a [DC](https://5e.tools/variantrules.html#difficulty%20class_xphb) equal to 8 plus the character's level. The more power flowing through a creature, the more likely they are to succumb to mutation.
 
-On a failed save, the character gains 1 [Corruption](https://5e.tools/conditionsdiseases.html#corruption_grimhollowcg24) level and rolls 1d20 on the [Great Beast Mutations](https://5e.tools/tables.html#great%20beast%20mutations_grimhollowcg24) table. If the result is a mutation that character already has, ignore the result and roll again.
+On a failed save, the character gains 1 [Corruption](https://5e.tools/conditionsdiseases.html#corruption_grimhollowcg24) level and rolls 1d20 on the [[Mutation and the Dangers of Magic#Mutations]] table. If the result is a mutation that character already has, ignore the result and roll again.
 
 A Mutation lasts until the character has no [Corruption](https://5e.tools/conditionsdiseases.html#corruption_grimhollowcg24) levels, or until they finish a [[Resting#Long Rest|Long Rest]].
-
 ## Mutations
 
 | 1d20 | Mutations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
@@ -37,9 +34,7 @@ A Mutation lasts until the character has no [Corruption](https://5e.tools/condi
 | 18   | Blood-Fueled Frenzy. If you are Bloodied, you have [Advantage](https://5e.tools/variantrules.html#advantage_xphb) on melee attack rolls, and attack rolls against you have [Advantage](https://5e.tools/variantrules.html#advantage_xphb). On each of your turns, you must first move as far as possible toward the nearest [Bloodied](https://5e.tools/conditionsdiseases.html#bloodied_xphb) creature you can see. If you are within 5 feet of it after moving, you must take the [Attack](https://5e.tools/actions.html#attack_xphb) action to attack that creature with a melee weapon or an [Unarmed Strike](https://5e.tools/variantrules.html#unarmed%20strike_xphb).      |
 | 19   | Eldritch Combustion. Your body fills with unStable eldritch power. If you are reduced to 0 [Hit Points](https://5e.tools/variantrules.html#hit%20points_xphb) you die instantly, and each creature within 20 feet of you must make a [Mutation check](https://5e.tools/adventure.html#grimhollowcg24,20,great%20beast%20mutations).                                                                                                                                                                                                                                                                                                                                               |
 | 20   | Permanent Transformation. You gain the [Aberrant Horror Transformation](https://5e.tools/charcreationoptions.html#aberrant%20horror_grimhollowpg24). If you already have this or another Transformation, you move to the next stage of that Transformation instead.                                                                                                                                                                                                                                                                                                                                                                                                               |
-
 # Curses' Effect on Bodily Autonomy
-
 Some rules and effects specifically call for a Mutation check. In addition, the GM can require a Mutation check whenever a character is exposed to powerful magic, curses, creatures, or other effects that put them in contact with eldritch horrors or unknowable forces.
 
 Here are some examples of when a Mutation check could be relevant and evocative:

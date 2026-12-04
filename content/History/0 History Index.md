@@ -4,7 +4,6 @@ title: History Index
 ---
 
 # History Index
-
 ```base
 filters:
   and:

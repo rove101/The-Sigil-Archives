@@ -4,7 +4,6 @@ title: Faction Index
 ---
 
 # Faction Index
-
 ```base
 filters:
   and:

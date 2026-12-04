@@ -3,16 +3,16 @@ publish: true
 ---
 
 # [[Kingdoms Develope across Osisia]]
-
 > [!caution|right] **[[Kingdoms Develope across Osisia]]**
 > ![[Default.jpg|250]]
 > | Era | Anthropomorphic |
 > | :--- | :--- |
 > | **Time Frame** | 5836 |
-> | Location | [[Oisia - Prime Singularity|Oisia]] |
+> | Location | [[Oisia - Prime Singularity\|Oisia]] |
 > | Preceding Era | N/A |
->
+> 
 > **Archive ID:** #Sig-H/1791334279
+
 
 <div style="clear: both;"></div>
 # Overview
@@ -34,5 +34,4 @@ views:
   - type: list
     name: References
 
-```
 ```

@@ -6,7 +6,6 @@ tags:
 ---
 
 # Character Index
-
 ```base
 filters:
   and:
