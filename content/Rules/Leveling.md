@@ -47,52 +47,6 @@ The table below shows how much XP is required to level up and how much XP is gai
 | 18    | 265,000  | 3,700 | 5,000  | 8,700  | 14,200 |
 | 19    | 305,000  | 5,200 | 5,500  | 10,700 | 17,200 |
 | 20    | 355,000  | 6,800 | 6,400  | 13,200 | 22,000 |
-# WIP
-### Leveling Requirements
-Definitions:
-	- Downtime: 1 weeks/5 days
-	- Day Length: 3 segments, Morning, Afternoon, Night.
-- [ ] Standard Leveling
-- [ ] Spiritual Leveling
-	- How to level a character: spend time training, learning, being taught.
-		- To gain a class level for which you already have, you must:
-			- Spend a downtime minus primary class modifier. ie, Dex for rogue (10-Dex Mod)
-			- Downtime does not need to be consecutive. Spending time during a part of a day counts as 1 point while spending the full day (Downtime Activity) counts as 4
-			- Having a teacher halves the requirement
-	- Don't award class levels on level up, instead award feats/boons. Downtime is the only way to level up a class. Spending downtime with a teacher who's class is the same provides 2
-		- +5 hp
-		- +1 ability score
-		- Feats/Boons related to what the player did the most
-## Multi-Classing
-To gain a level in a different class requires a teacher with the relevant skills.
-# Leveling up Requirements 
-To level in something, they have to take a long rest after gaining enough XP. (Side note: long rests only work in safe/peaceful environments. i.e. No wilderness)
-- ~~**Prestige class modification** Turns out prestige in 5/5.5e are just subclasses.~~
-## Level up Tweaks
-- Definitions:
-	- Downtime: 10 weeks
-	- Day Length: 4 segments, Morning, Noon, Afternoon, Night.
-- [ ] Standard Leveling
-- [ ] Spiritual Leveling
-	- How to level a character: spend time training, learning, being taught.
-		- To gain a class level for which you already have, you must:
-			- Spend a downtime minus primary class modifier. ie, Dex for rogue (10-Dex Mod)
-			- Downtime does not need to be consecutive. Spending time during a part of a day counts as 1 point while spending the full day (Downtime Activity) counts as 4
-			- Having a teacher halves the requirement
-	- Don't award class levels on level up, instead award feats/boons. Downtime is the only way to level up a class. Spending downtime with a teacher who's class is the same provides 2
-		- +5 hp
-		- +1 ability score
-		- Feats/Boons related to what the player did the most
-		- Reputation with a prominent faction. 
-		- Mix and match Subclass features?
-		- Magic items that level up with the player.
-			- Magic armor that gives advantage on death saves at level 3 and eventually flight at level 15.
-			- Boots that give +3 to stealth checks at level 5 and eventually water walking at level 10
-		- Level 5 they get a bastion.
-			- Narrative freedom on how they get it. Let the party decide?
-			- Long lost cousin to a rich family. A town is thankful for their help. A wealthy merchant puts in a good word/gives them some land.
-- To multi class, they need a teacher or some roleplay way to gain that level.
-	- 10 downtime -modifier for the primary stat of multi class. I.e. bard=Charisma so player must find a charismatic or musical or public speaker to learn how to be a bard. This takes 10 downtime sessions -their charisma modifier.
 # Character Modifiers
 A list of home brewed boons, bonuses, and feats
 ### Boons
@@ -121,7 +75,7 @@ All tool based boons should have a roll associated that uses the tool proficienc
 | Titan's Wrench                             | Athletics                                                        | You can tell how thick a man made surface is and how durable/stable it is. You gain advantage on Strength (Athletics) checks to open, warp, or destroy non-magical barriers, Chains, and bars. | As an action, you can tear a piece of heavy architecture cover weighing up to 500 lbs from the environment. You can wield it until the end of your next turn as a two-handed improvised shield giving +3 AC to all creatures within 5ft.                | You can also hurl it 30ft to force a creature to make a DC 17 Dex save, taking 4d10 bludgeoning damage and falling prone on a failure.                                                                                                                               |
 | Concussive Strikes                         | Strength                                                         | Weapons with the heavy weapon property can be used with one hand.                                                                                                                              | Your weapon attacks hit with horrifying concussive force. Weapon damage rolls deal an additional bonus to damage equal to your Strength Modifier. The bonus damage is thunder.                                                                          | Whenever you land a critical hit with a melee weapon using Strength, the target must succeed a Strength saving throw (DC 8+Prof+Str Mod) or become Stunned until the start of your next turn.                                                                        |
 | Anti-Magic Brawler                         | Athletics                                                        | You can attempt to dispel magical wards using raw strength at disadvantage.                                                                                                                    | When you would hit a barrier or creature protected by a protective spell, you can choose to make an Athletics check to dispel the effect.                                                                                                               | WIP: If you succeed at dispelling the magical effect, you can roll damage as part of the attack action as well.                                                                                                                                                      |
-| Oversized Weapon                           | Athletics                                                        | Your carrying capacity, push, pull, and lifting limits are doubled.                                                                                                                            | Your movement speed can't be reduced by non-magical terrain.                                                                                                                                                                                            | Rewrite for clarity: You can engage in two weapon fighting with any weapon as if 'your first weapon' had the light property.                                                                                                                                         |
+| Oversized Weapon                           | Athletics                                                        | Your carrying capacity, push, pull, and lifting limits are doubled.                                                                                                                            | Your movement speed can't be reduced by non-magical terrain.                                                                                                                                                                                            | Rewrite for clarity: When taking the attack action, you can ignore the light property requirement to allow two weapon fighting. Bonus action attack must have the light property.                                                                                    |
 | Primed Magika                              | Arcana                                                           | Use arcana for iniative                                                                                                                                                                        | Cantrips with a casting time of 1 action can be cast as a bonus action.                                                                                                                                                                                 | Two leveled spells can be cast per turn. One must be cast at the lowest level possible.                                                                                                                                                                              |
 | Anti-Magic Imperviousness                  | Wisdom                                                           | You know when you are being observed through magical means.                                                                                                                                    | You gain advantage on saving throws against being charmed, frightened, or put to sleep.                                                                                                                                                                 | If a creature would scry or read your thoughts, they must succeed a Wisdom saving throw against your Spell save DC or take 3d8 psychic damage and ends the spell.                                                                                                    |
 ### Proficiency
@@ -132,3 +86,13 @@ All tool based boons should have a roll associated that uses the tool proficienc
 - Arcane Imperviousness
 	- Skill Prerequisite: Wisdom score of 19+
 	- You are immune to the effects of spells of 2nd level or lower, unless you willingly allow them to affect you.
+Modify reputation table to reflect that better. Maybe change modifiers to levels of success based on type of favor. Small favors are always accommodated to borrowing/discounts on gear.%%
+		- Mix and match Subclass features?
+		- Magic items that level up with the player.
+			- Magic armor that gives advantage on death saves at level 3 and eventually flight at level 15.
+			- Boots that give +3 to stealth checks at level 5 and eventually water walking at level 10
+		- Level 5 they get a bastion.
+			- Narrative freedom on how they get it. Let the party decide?
+			- Long lost cousin to a rich family. A town is thankful for their help. A wealthy merchant puts in a good word/gives them some land.
+- To multi class, they need a teacher or some roleplay way to gain that level.
+	- 10 downtime -modifier for the primary stat of multi class. I.e. bard=Charisma so player must find a charismatic or musical or public speaker to learn how to be a bard. This takes 10 downtime sessions -their charisma modifier.
