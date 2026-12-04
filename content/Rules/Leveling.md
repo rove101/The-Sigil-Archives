@@ -22,31 +22,6 @@ To gain a [[Leveling#Hero Tier|Hero Tier]], a player must play the game. Hero Ti
 		- monk level with +5 dex mod requires 5 downtime points.
 		- With no teacher, player pays 500 gp and spends 2.5 days (3 morning and 2 evening downtime points). This leaves other half of week (downtime phase) for other events.
 		- With teacher player, player pays 500 gp and spends 1.5 days (2 morning and 1 evening downtime points). This leaves 3/5ths of week (downtime phase) for other events.
-### XP Table
-The table below shows how much XP is required to level up and how much XP is gained per each tier of Encounter. At level 4, an Easy Encounter awards 125 XP while at level 12 it awards 1000.
-
-| Level | XP Floor | Easy  | Medium | Hard   | Deadly |
-| ----- | -------- | ----- | ------ | ------ | ------ |
-| 1     | 0        | 25    | 50     | 75     | 100    |
-| 2     | 300      | 50    | 100    | 150    | 200    |
-| 3     | 900      | 75    | 150    | 225    | 400    |
-| 4     | 2,700    | 125   | 250    | 375    | 500    |
-| 5     | 6,500    | 250   | 500    | 750    | 1,100  |
-| 6     | 14,000   | 300   | 600    | 1,000  | 1,400  |
-| 7     | 23,000   | 350   | 750    | 1,300  | 1,700  |
-| 8     | 34,000   | 450   | 1,000  | 1,700  | 2,100  |
-| 9     | 48,000   | 550   | 1,300  | 2,000  | 2,600  |
-| 10    | 64,000   | 600   | 1,600  | 2,300  | 3,100  |
-| 11    | 85,000   | 800   | 1,900  | 2,900  | 4,100  |
-| 12    | 100,000  | 1000  | 2,200  | 3,700  | 4,700  |
-| 13    | 120,000  | 1100  | 2,600  | 4,200  | 5,400  |
-| 14    | 140,000  | 2,000 | 2,900  | 4,900  | 6,200  |
-| 15    | 165,000  | 2,100 | 3,300  | 5,400  | 7,800  |
-| 16    | 195,000  | 2,300 | 3,800  | 6,100  | 9,800  |
-| 17    | 225,000  | 2,700 | 4,500  | 7,200  | 11,700 |
-| 18    | 265,000  | 3,700 | 5,000  | 8,700  | 14,200 |
-| 19    | 305,000  | 5,200 | 5,500  | 10,700 | 17,200 |
-| 20    | 355,000  | 6,800 | 6,400  | 13,200 | 22,000 |
 # Character Modifiers
 A list of home brewed boons, bonuses, and feats
 ### Boons
