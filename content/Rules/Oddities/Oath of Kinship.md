@@ -1,6 +1,6 @@
 ---
 publish: true
-tags:
+aliases:
   - Subclass
   - Paladin
 ---
