@@ -17,7 +17,7 @@ aliases:
 	- 13th [Noble Sacrifice](https://5e.tools/spells.html#noble%20sacrifice_northlandsworldbook), [Sacrificial Siphon](https://5e.tools/spells.html#sacrificial%20siphon_crookedmoon24)
 	- 17th [Sword of Judgment](https://5e.tools/spells.html#sword%20of%20judgment_valdaplayerpack2), [Circle of Power](https://5e.tools/spells.html#circle%20of%20power_xphb)
 - Channel Divinity
-	- **Shielding Stride:** As a bonus action, you focus your willpower into a surge of protective speed. For the next minute, your movement speed increases by 10 feet, and your movement does not provoke attacks of opportunity. Additionally, if you end your movement within 5 feet of an ally, you can immediately use your reaction to interpose yourself, granting that ally a +2 bonus to their AC until the start of your next turn.
+	- **Shielding Stride:** As a bonus action, you focus your willpower into a surge of protective speed. For the next minute, your movement speed increases by 10 feet, and your movement does not provoke attacks of opportunity. Additionally, if you end your movement within 5 feet of an ally, they are granted a +2 bonus to their AC until the start of your next turn.
 # 7th Level
 - **Aura of Soothing:**
 	- Whenever a creature within your aura receives healing, they regain additional hit points equal to your Charisma modifier.
