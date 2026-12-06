@@ -10,12 +10,12 @@ aliases:
 - **Harbor the Shunned.** You are the shield for those whom the world cast out. Where others see pariahs, outcasts, or misfits, you see a family waiting to be gathered. You shall stand as a wall between the bully and the bullied, ensuring that no one is forced to walk the dark paths alone.
 - **Preserve the Hearth.** Every soul deserves a place where they are welcome, whole, and happy. You must respect and defend the harmony of a loving home, wherever you find it. It is not your place to disrupt a peaceful community, nor will you allow tyrants or bigots to uproot a family where love has taken root.
 # 3rd Level
-- Spell list (2 per paladin level)
-	- 3rd 1,2
-	- 5th 1,2
-	- 9th 1,2
-	- 13th 1,2
-	- 17th 1,2
+- Spell list
+	- 3rd [Neutralize Aura](https://5e.tools/spells.html#neutralize%20aura_grimhollowpg24), [Weapon Aegis](https://5e.tools/spells.html#weapon%20aegis_magus2024)
+	- 5th [Shielding Word](https://5e.tools/spells.html#shielding%20word_helianasguidetomonsterhunting), [Prayer of Healing](https://5e.tools/spells.html#prayer%20of%20healing_xphb)
+	- 9th [Faerie Toast](https://5e.tools/spells.html#faerie%20toast_bookofebontides), [Spectral Fury](https://5e.tools/spells.html#spectral%20fury_sgehpp)
+	- 13th [Noble Sacrifice](https://5e.tools/spells.html#noble%20sacrifice_northlandsworldbook), [Sacrificial Siphon](https://5e.tools/spells.html#sacrificial%20siphon_crookedmoon24)
+	- 17th [Sword of Judgment](https://5e.tools/spells.html#sword%20of%20judgment_valdaplayerpack2), [Circle of Power](https://5e.tools/spells.html#circle%20of%20power_xphb)
 - Channel Divinity
 	- **Shielding Stride:** As a bonus action, you focus your willpower into a surge of protective speed. For the next minute, your movement speed increases by 10 feet, and your movement does not provoke attacks of opportunity. Additionally, if you end your movement within 5 feet of an ally, you can immediately use your reaction to interpose yourself, granting that ally a +2 bonus to their AC until the start of your next turn.
 # 7th Level
